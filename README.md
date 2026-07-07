@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Joyin 👋
 
-<!--
-**joyinoyelude/joyinoyelude** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Finance Analyst | FP&A-focused | SQL · Power BI · Excel**
 
-Here are some ideas to get you started:
+I turn raw financial and operational data into insights that drive decisions — 
+with a background spanning insurance claims analytics, investment banking, and 
+property operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Right now I'm building my analytics portfolio, focused on financial modelling, budgeting, forecasting, and reporting for financial services
+
+---
+
+### 🔍 Featured Project
+
+**Insurance Profitability Engine**  
+A full analytics build on synthetic UK motor/home/travel insurance data — 
+SQL for data modelling, Power BI for dashboarding — analysing profitability 
+drivers and claims leakage across policy lines.  
+👉 [View the project](#) *(link goes here once we upload it)*
+
+---
+
+### 🧰 Tools I work with
+
+`SQL` `Power BI` `Excel` `Looker`
+
+---
+
+### 📫 Let's connect
+
+[[LinkedIn]] (https://www.linkedin.com/in/joyinoyelude/)
