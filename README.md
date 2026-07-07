@@ -10,7 +10,7 @@ Right now I'm building my analytics portfolio, focused on financial modelling, b
 
 ---
 
-### 🔍 Featured Project
+### Featured Project
 
 **Insurance Profitability Engine**  
 A full analytics build on synthetic UK motor/home/travel insurance data — 
@@ -20,12 +20,12 @@ drivers and claims leakage across policy lines.
 
 ---
 
-### 🧰 Tools I work with
+### Tools I work with
 
 `SQL` `Power BI` `Excel` `Looker`
 
 ---
 
-### 📫 Let's connect
+### Let's connect
 
 [[LinkedIn]] (https://www.linkedin.com/in/joyinoyelude/)
