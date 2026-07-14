@@ -1,14 +1,10 @@
 # Hi, I'm Joyin 👋
 
-**Finance Analyst | FP&A-focused | SQL · Power BI · Excel**
+**Finance and Operations Analyst | SQL · Power BI · Excel**
 
-I turn raw financial and operational data into insights that drive decisions — 
-with a background spanning insurance claims analytics, investment banking, and 
-property operations.
+I turn raw financial and operational data into insights that drive decisions, with a background spanning insurance claims analytics, investment banking, and property operations.
+Right now I'm building my analytics portfolio, focused on data and operational analytics, financial modelling, budgeting, forecasting, and reporting for financial services
 
-Right now I'm building my analytics portfolio, focused on financial modelling, budgeting, forecasting, and reporting for financial services
-
----
 
 ### Featured Project
 
