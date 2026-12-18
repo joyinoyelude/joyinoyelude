@@ -12,8 +12,7 @@ Right now I'm building my analytics portfolio, focused on data and operational a
 A full analytics build on synthetic UK motor/home/travel insurance data — 
 SQL for data modelling, Power BI for dashboarding — analysing profitability 
 drivers and claims leakage across policy lines.  
-👉 [View the project](#) *(link goes here once we upload it)*
-
+👉 [View the project](#)
 
 ---
 
